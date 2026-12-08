@@ -1,4 +1,4 @@
-# Passport-OTA
+# LineageOS 19.1 (Android 12L) for BlackBerry Passport – VoLTE & OTA Updates
 
 LineageOS 19.1 (Android 12L) for BlackBerry Passport – VoLTE & OTA Updates.
 
