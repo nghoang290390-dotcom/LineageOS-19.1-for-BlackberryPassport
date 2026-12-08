@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1795937893,
-      "filename": "lineage-19.1-20261129-UNOFFICIAL-hoang-wseries.zip",
-      "id": "c588c003bfb2f7c2cce427bbeb45d93e649ae25cee036e940238fa667f822add",
+      "datetime": 1796711706,
+      "filename": "lineage-19.1-20261208-UNOFFICIAL-hoang-wseries.zip",
+      "id": "eb6c3686ae92bdbd807db5089c080eaa2dd87c821a794b468f0a5b3e0d31910f",
       "romtype": "unofficial",
-      "size": 809430649,
-      "url": "https://github.com/nghoang290390-dotcom/Passport-OTA/releases/download/wseries-20261129-1795937893-v86-rc1/lineage-19.1-20261129-UNOFFICIAL-hoang-wseries.zip",
+      "size": 829852066,
+      "url": "https://github.com/nghoang290390-dotcom/Passport-OTA/releases/download/wseries-20261208-1796711706-v88-r1/lineage-19.1-20261208-UNOFFICIAL-hoang-wseries.zip",
       "version": "19.1"
     }
   ]
